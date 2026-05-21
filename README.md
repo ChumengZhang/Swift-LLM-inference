@@ -31,7 +31,7 @@
 ## What Conduit gives you
 
 - **Compile-time validated schemas** — Define the shape of LLM output with `@Generable` and catch mismatches before you ship.
-- **One API for every provider** — Claude, GPT-4o, Gemini, Ollama, MLX, CoreML, llama.cpp. Swap providers without rewriting your app.
+- **One API for every provider** — Claude, GPT-5.5, Gemini, Ollama, MLX, CoreML, llama.cpp. Swap providers without rewriting your app.
 - **Native tool calling** — Expose Swift functions to models with strongly-typed arguments. The tool loop is handled for you.
 - **Streaming + SwiftUI ready** — `AsyncSequence` streaming and an `@Observable` `ChatSession` that drops into a `View`.
 - **Fast local inference** — First-class MLX support tuned for Apple Silicon.
