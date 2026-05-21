@@ -43,7 +43,7 @@
 ### Swift Package Manager
 
 ```bash
-swift package add --url https://github.com/christopherkarani/Conduit --from 0.3.0
+swift package add --url https://github.com/christopherkarani/Conduit --from 0.3.14
 ```
 
 Or add it in Xcode: **File → Add Package Dependencies** → `https://github.com/christopherkarani/Conduit`
