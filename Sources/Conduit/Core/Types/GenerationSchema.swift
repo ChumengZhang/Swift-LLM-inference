@@ -461,6 +461,12 @@ public struct GenerationSchema: Sendable, Codable, CustomDebugStringConvertible 
             return node
 
         case .anyOf(let name, _, let choices):
+            guard !choices.isEmpty else {
+                throw SchemaError.emptyTypeChoices(
+                    schema: name ?? "",
+                    context: SchemaError.Context(debugDescription: "Empty anyOf choices")
+                )
+            }
             let nodes = try choices.map { try convertDynamic($0, nameMap: nameMap, defs: &defs) }
             let node = Node.anyOf(nodes)
             if let name = name {
